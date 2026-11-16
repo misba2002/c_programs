@@ -77,6 +77,7 @@ int  sum_value = (square*(square+1))/(2*n);
     if(left_dig_sum != sum_value ||  right_dig_sum != sum_value)
     {
           printf("Inalid square matrix generated!");
+          
           free(arr);
           return;
 
