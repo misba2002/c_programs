@@ -10,7 +10,7 @@ void product_of_matrix(int m, int n, int arr[m][n], int p, int q, int arr1[p][q]
    int res[m][q], row=0,col=0;
    
    int sum=0;
-   for(int i=0; i<n; i++)
+   
     for (int i = 0; i < m; i++)
     {
         for (int j = 0; j < q; j++)
