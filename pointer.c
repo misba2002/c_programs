@@ -19,6 +19,11 @@ int main()
     printf("Value of b through pointer pb is %d\n", *pb);
 
 
+    
+            
+ 
+
+
 
     
 }
